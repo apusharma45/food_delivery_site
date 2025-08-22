@@ -1,0 +1,152 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.container1 {
+    background-image: url("images/bg1.jpg");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.navbar {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.3);
+    align-items: center;
+}
+
+.nav-tabs {
+    margin: 15px;
+}
+.nav-tabs a {
+    font-size: 16px;
+    padding: 8px;
+    text-decoration: none;
+    color: white;
+}
+.nav-tabs a:hover {
+    background-color: white;
+    color: black;
+    border-radius: 1rem;  
+}
+#logo {
+    width: 40px;
+    margin: 5px;
+    margin-right: 15px;
+}
+
+.cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.cover h2 {
+    text-align: center;
+    width: 100%;
+    margin: 10px;
+    margin-top: 40px;
+    color: white;
+    font-size: 36px;
+}
+.cover p {
+    text-align: center;
+    width: 30%;
+    margin: 10px;
+    color: white;
+}
+.cover div {
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+#order-now {
+    height: 40px;
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#order-now:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.container2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.container2 h2 {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+}
+
+.services {
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    background-color: #ececec;
+    border: 3px solid brown;
+    border-radius: 10px;
+}
+
+.features {
+    margin-top: 20px;
+    height: 100px;
+    margin-bottom: 0px;
+}
+.service-names {
+    font-weight: bold;
+    font-size: 24px;
+    margin-top: 0px;
+    width: 100%;
+    text-align: center;
+}
+.service-details {
+    width: 80%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.container3 {
+    background: 
+      linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+      url('images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 3px solid gray;
+    margin-top: 30px;
+}
+
+.container3 h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.logos {
+    height: 70px;
+    margin: 30px;
+}
